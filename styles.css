@@ -7,3 +7,19 @@
 @media(max-width:760px){.hero-art{width:230px;right:12px;bottom:20px;transform:scale(.6)}.hero-art .art-chip{display:none}.hero p{max-width:210px}.stat strong small{display:inline;margin-left:3px}.stat-label{font-size:.8rem}.home-records{font-size:.875rem}}
 
 .ambiguous-entry{display:flex;align-items:center;gap:16px;padding:22px 24px;margin-top:20px;border:1px solid #e6d8b9;border-radius:16px;background:#fffaf0}.ambiguous-entry .mode-icon{margin:0;flex-shrink:0;background:#f6e9ca;color:#946e32}.ambiguous-entry strong{display:block;font-size:1rem;margin-bottom:7px}.ambiguous-entry>span:nth-child(2)>span{display:block;color:#806d4d;font-size:.875rem;line-height:1.7}.ambiguous-entry>.badge{margin-left:auto;white-space:nowrap;background:#f6e9ca;color:#806132}@media(max-width:760px){.ambiguous-entry{padding:18px 15px;gap:12px}.ambiguous-entry>.badge{display:none}.mobile-nav a{min-width:54px}.section-head{flex-wrap:wrap;gap:12px}}
+
+/* Focus mode only applies while a question is actually on screen. */
+.question-tools{display:flex;align-items:center;justify-content:flex-end;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.focus-toggle{border:1px solid #cfc6eb;border-radius:9px;padding:10px 14px;min-height:44px;background:var(--purple-light);color:var(--purple);font-size:.875rem;font-weight:600}
+.focus-progress,.focus-clock{display:none;font-size:.875rem;color:var(--muted)}
+.focus-clock{font-variant-numeric:tabular-nums}.focus-clock .urgent{color:var(--red)}
+body.focus-mode:has(.question-panel) .sidebar,body.focus-mode:has(.question-panel) .mobile-header,body.focus-mode:has(.question-panel) .mobile-nav,body.focus-mode:has(.question-panel) main>.page-heading,body.focus-mode:has(.question-panel) main>.section-head{display:none}
+body.focus-mode:has(.question-panel) main{max-width:960px;margin:0 auto;padding:16px 20px max(20px,env(safe-area-inset-bottom))}
+body.focus-mode .question-panel{padding:20px 24px;margin-bottom:14px}
+body.focus-mode .question-tools{justify-content:space-between;margin-bottom:12px}
+body.focus-mode .focus-progress,body.focus-mode .focus-clock{display:inline}
+body.focus-mode .question-layout{grid-template-columns:1fr;gap:0}
+body.focus-mode .exam-side{position:static;padding:18px 24px}
+body.focus-mode .question-title{margin-top:0}
+body.focus-mode .answer-grid{grid-template-columns:repeat(10,1fr);max-height:220px}
+@media(max-width:760px){body.focus-mode:has(.question-panel) main{padding:8px 8px max(12px,env(safe-area-inset-bottom))}body.focus-mode .question-panel{padding:14px 14px}body.focus-mode .question-tools{gap:8px}body.focus-mode .question-top{gap:8px;margin-bottom:12px}body.focus-mode .answer-grid{grid-template-columns:repeat(8,1fr)}}
