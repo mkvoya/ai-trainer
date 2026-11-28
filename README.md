@@ -40,7 +40,9 @@ npm run build
 
 ## GitHub Pages 发布
 
-网站地址：https://mkvoya.github.io/ai-trainer/
+网站入口：https://mkvoya.github.io/ai-trainer/
+
+当前账号主页已绑定 `tools.dong.mk`，GitHub 会把以上入口重定向到 https://tools.dong.mk/ai-trainer/ 。本项目没有单独绑定域名，也没有修改账号主页的现有设置。
 
 仓库：https://github.com/mkvoya/ai-trainer
 
